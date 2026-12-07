@@ -1,7 +1,7 @@
 {
-  "scanned_at": "2026-12-06T15:09:40.628203+00:00",
-  "duration_seconds": 32.6,
-  "total_opportunities": 64,
+  "scanned_at": "2026-12-07T18:20:57.105955+00:00",
+  "duration_seconds": 24.6,
+  "total_opportunities": 65,
   "source_stats": [
     {
       "portal": "Imovirtual",
@@ -41,7 +41,7 @@
     },
     {
       "portal": "Custo Justo",
-      "found": 20,
+      "found": 21,
       "method": "http_directo"
     },
     {
@@ -112,7 +112,7 @@
       "zone": "Lisboa Centro",
       "area_m2": 80.0,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.660892+00:00",
+      "scraped_at": "2026-12-07T18:21:00.981949+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -134,7 +134,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514427+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744222+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -156,7 +156,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514504+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744279+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -178,7 +178,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514552+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744311+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -200,7 +200,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514601+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744349+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -222,7 +222,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514645+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744382+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -244,7 +244,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514688+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744408+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -266,7 +266,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514740+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744438+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -288,7 +288,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514786+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744467+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -310,7 +310,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514869+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744494+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -332,7 +332,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514911+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744521+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -354,7 +354,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514949+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744546+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -376,7 +376,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.514986+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744572+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -398,7 +398,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515022+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744597+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -420,7 +420,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515056+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744623+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -442,7 +442,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515091+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744647+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -464,7 +464,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515126+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744707+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -486,7 +486,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515161+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744734+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -508,7 +508,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515192+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744758+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -530,7 +530,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515226+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744781+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -552,7 +552,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:56.515259+00:00",
+      "scraped_at": "2026-12-07T18:21:07.744802+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -574,7 +574,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267068+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425295+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -596,7 +596,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267102+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425323+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -618,7 +618,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267113+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425331+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -640,7 +640,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267123+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425339+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -662,7 +662,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267132+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425346+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -684,7 +684,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267141+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425353+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -697,16 +697,16 @@
     {
       "portal": "Watchfinder",
       "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-300m/212-30-41-20-01-003/457997",
-      "title": "Omega Seamaster 300m 212.30.41.20.01.003 Box Papers Year 2002",
-      "price": 3395.0,
-      "market_estimate": 3904.2499999999995,
+      "external_id": "https://www.watchfinder.com/watches/cartier/santos-de-cartier/wssa0037/459325",
+      "title": "Manufacturer's Warranty Cartier Santos De Cartier WSSA0037 Box Papers Year 2022",
+      "price": 7610.0,
+      "market_estimate": 8751.5,
       "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-300m/212-30-41-20-01-003/457997",
+      "url": "https://www.watchfinder.com/watches/cartier/santos-de-cartier/wssa0037/459325",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267253+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425430+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -714,175 +714,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "cdabb4f45009f839"
+      "id": "5f83f3de43caff3e"
     },
     {
       "portal": "Watchfinder",
       "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-300m/212-30-41-20-01-003/457257",
-      "title": "Omega Seamaster 300m 212.30.41.20.01.003 Box Papers Year 2015",
-      "price": 3900.0,
-      "market_estimate": 4485.0,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-300m/212-30-41-20-01-003/457257",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267301+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "d91e6a32bbf3fd83"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/rolex/datejust/16013/438846",
-      "title": "Vintage Rolex Datejust 16013 Box Papers Year 1978",
-      "price": 8050.0,
-      "market_estimate": 9257.5,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/rolex/datejust/16013/438846",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267338+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "94dc1434eb7b3e07"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-30-42-20-10-001/458545",
-      "title": "Omega Seamaster Diver 300m 210.30.42.20.10.001 Box Papers Year 2021",
-      "price": 5410.0,
-      "market_estimate": 6221.499999999999,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-30-42-20-10-001/458545",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267375+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "8be5e02735282db6"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/aqua-terra-150m-gents/220-10-41-21-01-002/460128",
-      "title": "New Price Omega Aqua Terra 150m Gents 220.10.41.21.01.002 Box Papers Year 2025",
-      "price": 5660.0,
-      "market_estimate": 6508.999999999999,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/aqua-terra-150m-gents/220-10-41-21-01-002/460128",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267412+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "02c90aa83d269d12"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/iwc/pilots-mark-xx/iw328204/450159",
-      "title": "Manufacturer's Warranty IWC Pilot's Mark XX IW328204 Box Papers Year 2024",
-      "price": 5410.0,
-      "market_estimate": 6221.499999999999,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/iwc/pilots-mark-xx/iw328204/450159",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267448+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "f502ed2b8ed79d06"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/rolex/datejust-lady-28/279160/453441",
-      "title": "Rolex Datejust Lady 28 279160 Box Papers Year 2025",
-      "price": 8745.0,
-      "market_estimate": 10056.75,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/rolex/datejust-lady-28/279160/453441",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267482+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "cea7da19fbedaede"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-03-001/460681",
-      "title": "New Price Manufacturer's Warranty Omega Seamaster Diver 300m 210.32.42.20.03.001 Box Papers Year 2025",
-      "price": 5030.0,
-      "market_estimate": 5784.5,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-03-001/460681",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267522+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "bfe4349cb513c3b7"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/cartier/tank-francaise/wsta0067/451159",
-      "title": "Manufacturer's Warranty Cartier Tank Francaise WSTA0067 Box Papers Year 2024",
+      "external_id": "https://www.watchfinder.com/watches/rolex/datejust/16220/457184",
+      "title": "Vintage Rolex Datejust 16220 Box Papers Year 1996",
       "price": 5535.0,
       "market_estimate": 6365.249999999999,
       "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/cartier/tank-francaise/wsta0067/451159",
+      "url": "https://www.watchfinder.com/watches/rolex/datejust/16220/457184",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267559+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425453+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -890,21 +736,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "30d57a8dd0ec88eb"
+      "id": "ee18d371edb59421"
     },
     {
       "portal": "Watchfinder",
       "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/hublot/big-bang/471-nx-7112-rx/452194",
-      "title": "Hublot Big Bang 471.NX.7112.RX Box Papers Year 2021",
-      "price": 14465.0,
-      "market_estimate": 16634.75,
+      "external_id": "https://www.watchfinder.com/watches/rolex/explorer/214270/459332",
+      "title": "Rolex Explorer 214270 Box Papers Year 2002",
+      "price": 6920.0,
+      "market_estimate": 7957.999999999999,
       "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/hublot/big-bang/471-nx-7112-rx/452194",
+      "url": "https://www.watchfinder.com/watches/rolex/explorer/214270/459332",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267592+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425475+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -912,21 +758,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "17b80fa8dcd8c9d4"
+      "id": "eb5f0333f7c34b73"
     },
     {
       "portal": "Watchfinder",
       "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-30-42-20-01-001/460193",
-      "title": "New Price Manufacturer's Warranty Omega Seamaster Diver 300m 210.30.42.20.01.001 Box Papers Year 2023",
-      "price": 5600.0,
-      "market_estimate": 6439.999999999999,
+      "external_id": "https://www.watchfinder.com/watches/jaeger-lecoultre/master-ultra-thin-moon/1368420/458219",
+      "title": "Manufacturer's Warranty Jaeger-LeCoultre Master Ultra Thin Moon 1368420 Box Papers Year 2023",
+      "price": 7550.0,
+      "market_estimate": 8682.5,
       "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-30-42-20-01-001/460193",
+      "url": "https://www.watchfinder.com/watches/jaeger-lecoultre/master-ultra-thin-moon/1368420/458219",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267632+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425498+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -934,21 +780,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "1ba56e80fa7a0c57"
+      "id": "47cbe754be8694ec"
     },
     {
       "portal": "Watchfinder",
       "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-30-42-20-01-001/457542",
-      "title": "Manufacturer's Warranty Omega Seamaster Diver 300m 210.30.42.20.01.001 Box Papers Year 2026",
-      "price": 5655.0,
-      "market_estimate": 6503.249999999999,
+      "external_id": "https://www.watchfinder.com/watches/tudor/pelagos/m25610tnl-0001/453870",
+      "title": "Tudor Pelagos M25610TNL-0001 Box Papers Year 2020",
+      "price": 3775.0,
+      "market_estimate": 4341.25,
       "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-30-42-20-01-001/457542",
+      "url": "https://www.watchfinder.com/watches/tudor/pelagos/m25610tnl-0001/453870",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267670+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425520+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -956,109 +802,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "1efb824c7856e7ce"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/tudor/black-bay/m79230b-0008/459348",
-      "title": "Tudor Black Bay M79230B-0008 Box Papers Year 2021",
-      "price": 3710.0,
-      "market_estimate": 4266.5,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/tudor/black-bay/m79230b-0008/459348",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267703+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "058b032907e60a45"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/iwc/portofino-chronograph/iw391008/457998",
-      "title": "IWC Portofino Chronograph IW391008 Box Papers Year 2016",
-      "price": 5160.0,
-      "market_estimate": 5933.999999999999,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/iwc/portofino-chronograph/iw391008/457998",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267735+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "4c533b28ca9591d1"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/tag-heuer/carrera/carrera/wbn2111-ba0639/460170",
-      "title": "New Price Tag Heuer Carrera WBN2111.BA0639 Box Papers Year 2023",
-      "price": 2265.0,
-      "market_estimate": 2604.75,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/tag-heuer/carrera/carrera/wbn2111-ba0639/460170",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267769+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "7a6cdc371f93e9f5"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/breitling/superocean-chrono/a13340/458495",
-      "title": "Breitling SuperOcean Chrono A13340 Box Papers Year 2011",
-      "price": 2955.0,
-      "market_estimate": 3398.2499999999995,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/breitling/superocean-chrono/a13340/458495",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267801+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "f1dd601ae5a1066a"
+      "id": "d066a741242f6018"
     },
     {
       "portal": "Watchfinder",
       "category": "relogio",
       "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-01-001/452665",
-      "title": "Manufacturer's Warranty Omega Seamaster Diver 300m 210.32.42.20.01.001 Box Papers Year 2022",
-      "price": 5285.0,
-      "market_estimate": 6077.749999999999,
+      "title": "New Price Manufacturer's Warranty Omega Seamaster Diver 300m 210.32.42.20.01.001 Box Papers Year 2022",
+      "price": 4950.0,
+      "market_estimate": 5692.5,
       "currency": "USD",
       "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-01-001/452665",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267838+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425547+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -1071,16 +829,16 @@
     {
       "portal": "Watchfinder",
       "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/aqua-terra-150m-gents/220-22-41-21-03-001/459342",
-      "title": "Manufacturer's Warranty Omega Aqua Terra 150m Gents 220.22.41.21.03.001 Box Papers Year 2024",
-      "price": 9310.0,
-      "market_estimate": 10706.5,
+      "external_id": "https://www.watchfinder.com/watches/omega/speedmaster-two-counters/332-10-41-51-01-002/460436",
+      "title": "New Price Manufacturer's Warranty Omega Speedmaster Two Counters 332.10.41.51.01.002 Box Papers Year 2025",
+      "price": 7800.0,
+      "market_estimate": 8970.0,
       "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/aqua-terra-150m-gents/220-22-41-21-03-001/459342",
+      "url": "https://www.watchfinder.com/watches/omega/speedmaster-two-counters/332-10-41-51-01-002/460436",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:59.267875+00:00",
+      "scraped_at": "2026-12-07T18:21:10.425573+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -1088,7 +846,667 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "dc093fa1284b4724"
+      "id": "f37e4b4ed501c295"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/longines/spirit/l3-812-4-63-2/452406",
+      "title": "New Price Manufacturer's Warranty Longines Spirit L3.812.4.63.2 Box Papers Year 2026",
+      "price": 2800.0,
+      "market_estimate": 3219.9999999999995,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/longines/spirit/l3-812-4-63-2/452406",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425597+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "565af1817d976729"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/rolex/datejust-lady-28/279174/430778",
+      "title": "New Price Rolex Datejust Lady 28 279174 Box Papers Year 2021",
+      "price": 11305.0,
+      "market_estimate": 13000.749999999998,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/rolex/datejust-lady-28/279174/430778",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425619+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "1b4c5f4b17bed71c"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/iwc/pilots-mark-xx/iw328204/460201",
+      "title": "New Price Manufacturer's Warranty IWC Pilot's Mark XX IW328204 Box Papers Year 2026",
+      "price": 5495.0,
+      "market_estimate": 6319.249999999999,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/iwc/pilots-mark-xx/iw328204/460201",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425644+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "64b86522d3239a2c"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/omega/aqua-terra-150m-gents/2503-33-00/442054",
+      "title": "New Price Omega Aqua Terra 150m Gents 2503.33.00 Box Papers Year 2007",
+      "price": 3900.0,
+      "market_estimate": 4485.0,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/omega/aqua-terra-150m-gents/2503-33-00/442054",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425667+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "77e9d850a960aac7"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/patek-philippe/complications/5396r-015/458794",
+      "title": "New Price Patek Philippe Complications 5396R-015 Box Papers Year 2023",
+      "price": 54455.0,
+      "market_estimate": 62623.24999999999,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/patek-philippe/complications/5396r-015/458794",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425691+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "eff5e11f78ba2ff2"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-01-001/442655",
+      "title": "New Price Manufacturer's Warranty Omega Seamaster Diver 300m 210.32.42.20.01.001 Box Papers Year 2023",
+      "price": 4950.0,
+      "market_estimate": 5692.5,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-01-001/442655",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425723+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "eda2b3e157ab1691"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/omega/planet-ocean/232-30-42-21-01-001/460197",
+      "title": "New Price Omega Planet Ocean 232.30.42.21.01.001 Box Papers Year 2013",
+      "price": 4250.0,
+      "market_estimate": 4887.5,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/omega/planet-ocean/232-30-42-21-01-001/460197",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425747+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "8fdf5094a1b50b23"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/longines/conquest/l1-648-4-78-2/457869",
+      "title": "New Price Longines Conquest L1.648.4.78.2 Box Papers Year 2024",
+      "price": 3405.0,
+      "market_estimate": 3915.7499999999995,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/longines/conquest/l1-648-4-78-2/457869",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425769+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "2d6eb5458d3b55c5"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/jaeger-lecoultre/reverso-classic-large-small-seconds/3858520/457000",
+      "title": "New Price Jaeger-LeCoultre Reverso Classic Large Small Seconds 3858520 Box Papers Year 2020",
+      "price": 7650.0,
+      "market_estimate": 8797.5,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/jaeger-lecoultre/reverso-classic-large-small-seconds/3858520/457000",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425793+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "9abaaf3d43ca84d4"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/tudor/black-bay-58/m7939g1a0nru-0002/446881",
+      "title": "New Price Manufacturer's Warranty Tudor Black Bay 58 M7939G1A0NRU-0002 Box Papers Year 2025",
+      "price": 4250.0,
+      "market_estimate": 4887.5,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/tudor/black-bay-58/m7939g1a0nru-0002/446881",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425816+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "b2d722c0d0479c71"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/jaeger-lecoultre/master-control/4148420/441850",
+      "title": "New Price Manufacturer's Warranty Jaeger-LeCoultre Master Control 4148420 Box Papers Year 2022",
+      "price": 9500.0,
+      "market_estimate": 10925.0,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/jaeger-lecoultre/master-control/4148420/441850",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:10.425840+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "76ff62ea20cf14a1"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/fantastico-apartamento-t3-remo-45431144?utm_source=li&utm_medium=gallery&utm_content=45431144",
+      "title": "Fantástico Apartamento T3 Remodelado junto ao Mercado da Encarnação",
+      "price": null,
+      "market_estimate": 554400.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/fantastico-apartamento-t3-remo-45431144?utm_source=li&utm_medium=gallery&utm_content=45431144",
+      "zone": "Lisboa Centro",
+      "area_m2": 77.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.981791+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "e16a35d665644951"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-com-suite-e-varandas-rua-do-45419814",
+      "title": "T3 Com Suíte E Varandas Rua Dos Soeros Lisboa...",
+      "price": null,
+      "market_estimate": 648000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-com-suite-e-varandas-rua-do-45419814",
+      "zone": "Lisboa Centro",
+      "area_m2": 90.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982096+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "4b20a4b7d4cf28d0"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t1-1-com-quintal-privativo-na--45150460",
+      "title": "T1+1 Com Quintal Privativo Na Estefânia, Lisboa",
+      "price": null,
+      "market_estimate": 345600.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t1-1-com-quintal-privativo-na--45150460",
+      "zone": "Lisboa Centro",
+      "area_m2": 48.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982235+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "b1b3159e4551f3c3"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-2-mafra-45536183",
+      "title": "Apartamento T1+2 Mafra",
+      "price": null,
+      "market_estimate": 374400.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-2-mafra-45536183",
+      "zone": "Lisboa Centro",
+      "area_m2": 52.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982371+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "b2a8bfc1a30e582b"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-remodelado-com-2-terracos-e-45419674",
+      "title": "T3 Remodelado com 2 Terraços e Localização Central",
+      "price": null,
+      "market_estimate": 655200.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-remodelado-com-2-terracos-e-45419674",
+      "zone": "Lisboa Centro",
+      "area_m2": 91.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982511+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "62e5a20de5cdf916"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-alverca-do-r-43618404",
+      "title": "Apartamento T2 em Alverca do Ribatejo e Sobralinho de 190,00 m2",
+      "price": null,
+      "market_estimate": 1368000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-alverca-do-r-43618404",
+      "zone": "Lisboa Centro",
+      "area_m2": 190.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982659+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "c2bdabbeeefa1e3e"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/espetacular-apartamento-t4-em--45419413",
+      "title": "Espetacular Apartamento T4 Em Loures -...",
+      "price": null,
+      "market_estimate": 993600.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/espetacular-apartamento-t4-em--45419413",
+      "zone": "Lisboa Centro",
+      "area_m2": 138.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982844+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "6532269b52332ad7"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-remodelado-com--45126084",
+      "title": "Apartamento T2 Remodelado com 56 m2 inserido no rés do chão de um pequeno edifício situado em Benfica.",
+      "price": null,
+      "market_estimate": 403200.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-remodelado-com--45126084",
+      "zone": "Lisboa Centro",
+      "area_m2": 56.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.982982+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "def11df5beef3253"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-com-suite-e-varanda-com-ele-45558291",
+      "title": "T3 Com Suíte E Varanda Com Elegância E Conforto...",
+      "price": null,
+      "market_estimate": 504000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-com-suite-e-varanda-com-ele-45558291",
+      "zone": "Lisboa Centro",
+      "area_m2": 70.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983120+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "d4dfd935919d85ef"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-linda-a-velha-moinhos-45019758",
+      "title": "T3 linda-a-velha (moinhos)",
+      "price": null,
+      "market_estimate": 756000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-linda-a-velha-moinhos-45019758",
+      "zone": "Lisboa Centro",
+      "area_m2": 105.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983252+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "4358c0e6749df0aa"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45347318",
+      "title": "Apartamento T2 Mafra",
+      "price": null,
+      "market_estimate": 784800.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45347318",
+      "zone": "Lisboa Centro",
+      "area_m2": 109.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983388+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "86398fb2d66ae364"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-nas-laranjeiras-45558237",
+      "title": "Apartamento T4 nas Laranjeiras, Junto ao Jardim Zoológico, com Bons Acessos.",
+      "price": null,
+      "market_estimate": 770400.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-nas-laranjeiras-45558237",
+      "zone": "Lisboa Centro",
+      "area_m2": 107.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983529+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "f7ec436410513216"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-aguas-livres-45149618",
+      "title": "Apartamento T2 em Águas Livres de 56 m2",
+      "price": null,
+      "market_estimate": 403200.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-aguas-livres-45149618",
+      "zone": "Lisboa Centro",
+      "area_m2": 56.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983648+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "a156509751594228"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-em-areeiro-de-5-44888188",
+      "title": "Apartamento T1 em Areeiro de 54 m2",
+      "price": null,
+      "market_estimate": 388800.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-em-areeiro-de-5-44888188",
+      "zone": "Lisboa Centro",
+      "area_m2": 54.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983783+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "0f1a0c0ecaa9a73f"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-mafra-45442962",
+      "title": "Apartamento T3 Mafra",
+      "price": null,
+      "market_estimate": 1094400.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-mafra-45442962",
+      "zone": "Lisboa Centro",
+      "area_m2": 152.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.983914+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "3501b0e4af5a714c"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/duplex-t4-1-de-ultimo-piso-com-45419048",
+      "title": "Duplex T4+1 de Último Piso com Vista 360° em Lisboa",
+      "price": null,
+      "market_estimate": 1584000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/duplex-t4-1-de-ultimo-piso-com-45419048",
+      "zone": "Lisboa Centro",
+      "area_m2": 220.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.984060+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "7061598e0ab624d0"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-algueirao-me-45558020",
+      "title": "Apartamento t3 em algueirão-mem martins com vista para o palácio da pena",
+      "price": null,
+      "market_estimate": 669600.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-algueirao-me-45558020",
+      "zone": "Lisboa Centro",
+      "area_m2": 93.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.984200+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "87f81056e7a3e2ca"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-cascais-e-es-45557996",
+      "title": "Apartamento T2 em Cascais e Estoril",
+      "price": null,
+      "market_estimate": 612000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-cascais-e-es-45557996",
+      "zone": "Lisboa Centro",
+      "area_m2": 85.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.984329+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "279ea479e5351e17"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-remodelado-e-co-45214637",
+      "title": "Apartamento T3 Remodelado e com Arrecadação em Benfica (ag5534)",
+      "price": null,
+      "market_estimate": 568800.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-remodelado-e-co-45214637",
+      "zone": "Lisboa Centro",
+      "area_m2": 79.0,
+      "posted_date": null,
+      "scraped_at": "2026-12-07T18:21:00.984471+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "05c38c2c2a8ecafc"
     },
     {
       "portal": "Custo Justo",
@@ -1096,13 +1514,13 @@
       "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45525891?utm_source=li&utm_medium=gallery&utm_content=45525891",
       "title": "Apartamento T2 Mafra",
       "price": null,
-      "market_estimate": 705600.0,
+      "market_estimate": 627200.0,
       "currency": "EUR",
       "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45525891?utm_source=li&utm_medium=gallery&utm_content=45525891",
-      "zone": "Lisboa Centro",
+      "zone": "Parque das Nações",
       "area_m2": 98.0,
       "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.661183+00:00",
+      "scraped_at": "2026-12-07T18:21:04.042522+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1111,402 +1529,6 @@
       "score": 0,
       "confidence": 0.85,
       "id": "b186724370d33d22"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-totalmente-remo-44772943",
-      "title": "Apartamento T2 Totalmente Remodelado Em Oeiras...",
-      "price": null,
-      "market_estimate": 583200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-totalmente-remo-44772943",
-      "zone": "Lisboa Centro",
-      "area_m2": 81.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.661450+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "023803a1659e4c1e"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-em-cascais-quint-45499407",
-      "title": "Apartamento em cascais - quinta do rosário",
-      "price": null,
-      "market_estimate": 511200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-em-cascais-quint-45499407",
-      "zone": "Lisboa Centro",
-      "area_m2": 71.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.661686+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "1de26801885d10c4"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-com-arrecadacao-45496324",
-      "title": "Apartamento t3 com arrecadação na tapada das mercês mem martins",
-      "price": null,
-      "market_estimate": 748800.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-com-arrecadacao-45496324",
-      "zone": "Lisboa Centro",
-      "area_m2": 104.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.661945+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "24e37ee3dfef4fbb"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-cascais-45495083",
-      "title": "Apartamento t2 cascais",
-      "price": null,
-      "market_estimate": 504000.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-cascais-45495083",
-      "zone": "Lisboa Centro",
-      "area_m2": 70.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.662225+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "8e287ef4194a6223"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/duplex-t3-duplex-mafra-44740039",
-      "title": "Duplex T3 Duplex Mafra",
-      "price": null,
-      "market_estimate": 878400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/duplex-t3-duplex-mafra-44740039",
-      "zone": "Lisboa Centro",
-      "area_m2": 122.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.662477+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "f2e01f1d9150344a"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-duplex-mafra-44740015",
-      "title": "Apartamento T3 Duplex Mafra",
-      "price": null,
-      "market_estimate": 878400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-duplex-mafra-44740015",
-      "zone": "Lisboa Centro",
-      "area_m2": 122.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.662715+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "22741849aaf44515"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45422380",
-      "title": "Apartamento T2 Mafra",
-      "price": null,
-      "market_estimate": 691200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45422380",
-      "zone": "Lisboa Centro",
-      "area_m2": 96.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.662928+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "4daa2374641c12ce"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45422378",
-      "title": "Apartamento T2 Mafra",
-      "price": null,
-      "market_estimate": 842400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-45422378",
-      "zone": "Lisboa Centro",
-      "area_m2": 117.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.663140+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "94c17fe2ed47ef46"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/-reservado-t2-alverca-ot-44394472",
-      "title": "** Reservado*** T2 Alverca, Ótima Localização,...",
-      "price": null,
-      "market_estimate": 388800.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/-reservado-t2-alverca-ot-44394472",
-      "zone": "Lisboa Centro",
-      "area_m2": 54.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.663384+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "65989da47b244cca"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/benfica-t3-totalmente-remode-45230215",
-      "title": "Benfica | t3 totalmente remodelado | arrecadação 12,80 m²",
-      "price": null,
-      "market_estimate": 92160.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/benfica-t3-totalmente-remode-45230215",
-      "zone": "Lisboa Centro",
-      "area_m2": 12.8,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.663603+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "24b5333b110a3383"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-com-duas-frente-45158436",
-      "title": "Apartamento T3 Com Duas Frentes | Agualva | Excelente Localização",
-      "price": null,
-      "market_estimate": 720000.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-com-duas-frente-45158436",
-      "zone": "Lisboa Centro",
-      "area_m2": 100.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.663835+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "c817c161beffcd57"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-em-benfica-remodelado-l-45230196",
-      "title": "T3 em benfica | remodelado | lisboa",
-      "price": null,
-      "market_estimate": 626400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-em-benfica-remodelado-l-45230196",
-      "zone": "Lisboa Centro",
-      "area_m2": 87.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.664049+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "875f9d82606f72ef"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-sao-domingos-de-45230124",
-      "title": "Apartamento t3 são domingos de benfica - lisboa",
-      "price": null,
-      "market_estimate": 698400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-sao-domingos-de-45230124",
-      "zone": "Lisboa Centro",
-      "area_m2": 97.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.664282+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "c0ec16ce2004d8ee"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-em-alfragide-43880742",
-      "title": "Apartamento T4 em Alfragide",
-      "price": null,
-      "market_estimate": 799200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-em-alfragide-43880742",
-      "zone": "Lisboa Centro",
-      "area_m2": 111.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.664494+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "531ce77b0531a68b"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-2-no-largo-do-c-45008708",
-      "title": "Apartamento T2+2 No Largo Do Carmo",
-      "price": null,
-      "market_estimate": 849600.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-2-no-largo-do-c-45008708",
-      "zone": "Lisboa Centro",
-      "area_m2": 118.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.664716+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "4c8410056d6e4af3"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t2-duplex-inserido-em-vila-com-45008393",
-      "title": "T2 Duplex inserido em vila com pátio em Campo de Ourique",
-      "price": null,
-      "market_estimate": 388800.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t2-duplex-inserido-em-vila-com-45008393",
-      "zone": "Lisboa Centro",
-      "area_m2": 54.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.664945+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "4e1ad233ae01f122"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t6-em-sao-vicente--45493310",
-      "title": "Apartamento T6 em São Vicente de 421 m2",
-      "price": null,
-      "market_estimate": 3031200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t6-em-sao-vicente--45493310",
-      "zone": "Lisboa Centro",
-      "area_m2": 421.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.665153+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "fbd6501af7840b24"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-benfica-remodelado-inclui-h-45229780",
-      "title": "T3 benfica remodelado inclui home staging",
-      "price": null,
-      "market_estimate": 547200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-benfica-remodelado-inclui-h-45229780",
-      "zone": "Lisboa Centro",
-      "area_m2": 76.0,
-      "posted_date": null,
-      "scraped_at": "2026-12-06T15:09:47.665382+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "8b33ab126bbb5310"
     }
   ]
 }
