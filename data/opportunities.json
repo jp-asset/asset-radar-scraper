@@ -1,7 +1,7 @@
 {
-  "scanned_at": "2027-01-01T14:27:24.599085+00:00",
-  "duration_seconds": 31.7,
-  "total_opportunities": 65,
+  "scanned_at": "2027-01-02T12:57:41.423417+00:00",
+  "duration_seconds": 26.3,
+  "total_opportunities": 66,
   "source_stats": [
     {
       "portal": "Imovirtual",
@@ -41,7 +41,7 @@
     },
     {
       "portal": "Custo Justo",
-      "found": 21,
+      "found": 22,
       "method": "http_directo"
     },
     {
@@ -103,16 +103,16 @@
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6737392-usado-2025-citroen-c3-101-cv",
-      "title": "Citroën C3 101 HP | Bom preço",
-      "price": 13400.0,
-      "market_estimate": 15409.999999999998,
+      "external_id": "https://www.autouncle.pt/pt/d/6715062-usado-2021-bmw-x1-116-cv",
+      "title": "BMW X1 116 HP | Super preço",
+      "price": 20490.0,
+      "market_estimate": 23563.499999999996,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6737392-usado-2025-citroen-c3-101-cv",
+      "url": "https://www.autouncle.pt/pt/d/6715062-usado-2021-bmw-x1-116-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907202+00:00",
+      "scraped_at": "2027-01-02T12:57:53.212046+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -120,21 +120,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "8eeca89ca5df3d88"
+      "id": "02f77f43cf88ff90"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6695767-usado-2025-toyota-c-hr-trend-220-cv",
-      "title": "Toyota C-HR Trend 220 HP | Bom preço",
-      "price": 33499.0,
-      "market_estimate": 38523.85,
+      "external_id": "https://www.autouncle.pt/pt/d/6560360-usado-2021-ds-automobiles-ds3-crossback-performance-110-cv",
+      "title": "DS Automobiles DS3 Crossback Performance 110 HP | Bom preço",
+      "price": 16490.0,
+      "market_estimate": 18963.5,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6695767-usado-2025-toyota-c-hr-trend-220-cv",
+      "url": "https://www.autouncle.pt/pt/d/6560360-usado-2021-ds-automobiles-ds3-crossback-performance-110-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907282+00:00",
+      "scraped_at": "2027-01-02T12:57:53.212150+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -142,21 +142,197 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "9371091a988198d1"
+      "id": "95a11674c31e7c8a"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6752807-usado-2024-renault-megane-grandtour-115-cv",
-      "title": "Renault Mégane GrandTour 115 HP | Bom preço",
+      "external_id": "https://www.autouncle.pt/pt/d/6761381-usado-2019-seat-arona-115-cv",
+      "title": "Seat Arona 115 HP | Bom preço",
+      "price": 11989.0,
+      "market_estimate": 13787.349999999999,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6761381-usado-2019-seat-arona-115-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212224+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "699ca7929684e7e7"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6549088-usado-2023-toyota-yaris-hybrid-comfort-115-cv",
+      "title": "Toyota Yaris Hybrid Comfort 115 HP | Super preço",
+      "price": 19990.0,
+      "market_estimate": 22988.5,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6549088-usado-2023-toyota-yaris-hybrid-comfort-115-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212319+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "5c05d1de37072fe5"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6766580-usado-2023-byd-atto-3-204-cv",
+      "title": "BYD Atto 3 204 HP | Bom preço",
+      "price": 26899.0,
+      "market_estimate": 30933.85,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6766580-usado-2023-byd-atto-3-204-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212424+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "c1822fe955159921"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6769917-usado-2018-nissan-qashqai-115-cv",
+      "title": "Nissan Qashqai 115 HP | Bom preço",
+      "price": 15450.0,
+      "market_estimate": 17767.5,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6769917-usado-2018-nissan-qashqai-115-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212508+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "15ff38179bd8087b"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6739232-usado-2018-vw-golf-vii-115-cv",
+      "title": "Volkswagen Golf VII 115 HP | Bom preço",
+      "price": 11990.0,
+      "market_estimate": 13788.499999999998,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6739232-usado-2018-vw-golf-vii-115-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212572+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "d5c721c0acfff214"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6743418-usado-2024-skoda-kamiq-110-cv",
+      "title": "Skoda Kamiq 110 HP | Bom preço",
+      "price": 16950.0,
+      "market_estimate": 19492.5,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6743418-usado-2024-skoda-kamiq-110-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212635+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "d28bd8f7968b2b27"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6688053-usado-2020-bmw-116-116-cv",
+      "title": "BMW 116 116 HP | Bom preço",
+      "price": 18750.0,
+      "market_estimate": 21562.5,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6688053-usado-2020-bmw-116-116-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212698+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "00f740ca116048ee"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6636293-usado-2023-seat-leon-116-cv",
+      "title": "Seat Leon 116 HP | Bom preço",
+      "price": 18750.0,
+      "market_estimate": 21562.5,
+      "currency": "EUR",
+      "url": "https://www.autouncle.pt/pt/d/6636293-usado-2023-seat-leon-116-cv",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:53.212756+00:00",
+      "details": {
+        "fonte_raw": "autouncle_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "eccefcb77aee875f"
+    },
+    {
+      "portal": "AutoUncle",
+      "category": "carro",
+      "external_id": "https://www.autouncle.pt/pt/d/6743371-usado-2022-citroen-c5-aircross-130-cv",
+      "title": "Citroën C5 Aircross 130 HP | Bom preço",
       "price": 18990.0,
       "market_estimate": 21838.5,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6752807-usado-2024-renault-megane-grandtour-115-cv",
+      "url": "https://www.autouncle.pt/pt/d/6743371-usado-2022-citroen-c5-aircross-130-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907343+00:00",
+      "scraped_at": "2027-01-02T12:57:53.212813+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -164,21 +340,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "982bdb4d50a8b5b2"
+      "id": "1db077848513688c"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6755283-usado-2016-dacia-duster-125-cv",
-      "title": "Dacia Duster 125 HP | Bom preço",
-      "price": 9900.0,
-      "market_estimate": 11385.0,
+      "external_id": "https://www.autouncle.pt/pt/d/6626706-usado-2024-skoda-kamiq-95-cv",
+      "title": "Skoda Kamiq 95 HP | Bom preço",
+      "price": 15250.0,
+      "market_estimate": 17537.5,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6755283-usado-2016-dacia-duster-125-cv",
+      "url": "https://www.autouncle.pt/pt/d/6626706-usado-2024-skoda-kamiq-95-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907403+00:00",
+      "scraped_at": "2027-01-02T12:57:53.212866+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -186,21 +362,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "aa6ca349d822dc93"
+      "id": "a54a2ca743ea9a62"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6755051-usado-2023-audi-a3-110-cv",
-      "title": "Audi A3 110 HP | Bom preço",
-      "price": 20990.0,
-      "market_estimate": 24138.499999999996,
+      "external_id": "https://www.autouncle.pt/pt/d/6718776-usado-2024-nissan-juke-114-cv",
+      "title": "Nissan Juke 114 HP | Bom preço",
+      "price": 18990.0,
+      "market_estimate": 21838.5,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6755051-usado-2023-audi-a3-110-cv",
+      "url": "https://www.autouncle.pt/pt/d/6718776-usado-2024-nissan-juke-114-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907454+00:00",
+      "scraped_at": "2027-01-02T12:57:53.212917+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -208,21 +384,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "40351051b5819ae0"
+      "id": "37031f7d9d36ea5b"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6719573-usado-2024-citroen-c4-131-cv",
-      "title": "Citroën C4 131 HP | Bom preço",
-      "price": 14990.0,
-      "market_estimate": 17238.5,
+      "external_id": "https://www.autouncle.pt/pt/d/6746658-usado-2023-audi-q2-110-cv",
+      "title": "Audi Q2 110 HP | Bom preço",
+      "price": 20350.0,
+      "market_estimate": 23402.5,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6719573-usado-2024-citroen-c4-131-cv",
+      "url": "https://www.autouncle.pt/pt/d/6746658-usado-2023-audi-q2-110-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907501+00:00",
+      "scraped_at": "2027-01-02T12:57:53.212969+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -230,21 +406,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "1a3f402dd53af53f"
+      "id": "0822ba90ef117f24"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6673308-usado-2024-peugeot-2008-101-cv",
-      "title": "Peugeot 2008 101 HP | Bom preço",
-      "price": 15989.0,
-      "market_estimate": 18387.35,
+      "external_id": "https://www.autouncle.pt/pt/d/6747646-usado-2023-byd-atto-3-204-cv",
+      "title": "BYD Atto 3 204 HP | Bom preço",
+      "price": 26899.0,
+      "market_estimate": 30933.85,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6673308-usado-2024-peugeot-2008-101-cv",
+      "url": "https://www.autouncle.pt/pt/d/6747646-usado-2023-byd-atto-3-204-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907560+00:00",
+      "scraped_at": "2027-01-02T12:57:53.213051+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -252,21 +428,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "de872dd7eebec88b"
+      "id": "8074d6729118261e"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6730161-usado-2021-citroen-c4-131-cv",
-      "title": "Citroën C4 131 HP | Bom preço",
-      "price": 14990.0,
-      "market_estimate": 17238.5,
+      "external_id": "https://www.autouncle.pt/pt/d/6747587-usado-2023-byd-atto-3-204-cv",
+      "title": "BYD Atto 3 204 HP | Bom preço",
+      "price": 26899.0,
+      "market_estimate": 30933.85,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6730161-usado-2021-citroen-c4-131-cv",
+      "url": "https://www.autouncle.pt/pt/d/6747587-usado-2023-byd-atto-3-204-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907627+00:00",
+      "scraped_at": "2027-01-02T12:57:53.213123+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -274,21 +450,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "90361d4835422de5"
+      "id": "a10a7d589ca9b665"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6691849-usado-2025-citroen-e-c3-113-cv",
-      "title": "Citroën e-C3 113 HP | Bom preço",
-      "price": 19990.0,
-      "market_estimate": 22988.5,
+      "external_id": "https://www.autouncle.pt/pt/d/6776663-usado-2025-volvo-xc40-163-cv",
+      "title": "Volvo XC40 163 HP | Super preço",
+      "price": 31499.0,
+      "market_estimate": 36223.85,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6691849-usado-2025-citroen-e-c3-113-cv",
+      "url": "https://www.autouncle.pt/pt/d/6776663-usado-2025-volvo-xc40-163-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907675+00:00",
+      "scraped_at": "2027-01-02T12:57:53.213189+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -296,21 +472,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "06f8f2d938262529"
+      "id": "c786637d070515c8"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6577004-usado-2022-ford-focus-125-cv",
-      "title": "Ford Focus 125 HP | Super preço",
-      "price": 12990.0,
-      "market_estimate": 14938.499999999998,
+      "external_id": "https://www.autouncle.pt/pt/d/6776529-usado-2025-alfa-romeo-junior-edizione-speciale-145-cv",
+      "title": "Alfa Romeo Junior Edizione Speciale 145 HP | Super preço",
+      "price": 6.0,
+      "market_estimate": 6.8999999999999995,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6577004-usado-2022-ford-focus-125-cv",
+      "url": "https://www.autouncle.pt/pt/d/6776529-usado-2025-alfa-romeo-junior-edizione-speciale-145-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907721+00:00",
+      "scraped_at": "2027-01-02T12:57:53.213251+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -318,21 +494,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "4a7183d5c9f7dd33"
+      "id": "c6f23c1d747ebcd1"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6581318-usado-2019-citroen-c3-aircross-82-cv",
-      "title": "Citroën C3 Aircross 82 HP | Bom preço",
-      "price": 9290.0,
-      "market_estimate": 10683.5,
+      "external_id": "https://www.autouncle.pt/pt/d/6776524-usado-2023-fiat-ducato-140-cv",
+      "title": "Fiat Ducato 140 HP | Super preço",
+      "price": 21990.0,
+      "market_estimate": 25288.499999999996,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6581318-usado-2019-citroen-c3-aircross-82-cv",
+      "url": "https://www.autouncle.pt/pt/d/6776524-usado-2023-fiat-ducato-140-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907768+00:00",
+      "scraped_at": "2027-01-02T12:57:53.213311+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -340,21 +516,21 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "88e5279d59f80c09"
+      "id": "7bdb4064dcf25293"
     },
     {
       "portal": "AutoUncle",
       "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6734911-usado-2024-citroen-c4-131-cv",
-      "title": "Citroën C4 131 HP | Bom preço",
-      "price": 15990.0,
-      "market_estimate": 18388.5,
+      "external_id": "https://www.autouncle.pt/pt/d/6776521-usado-2023-opel-corsa-elegance-75-cv",
+      "title": "Opel Corsa Elegance 75 HP | Super preço",
+      "price": 10990.0,
+      "market_estimate": 12638.499999999998,
       "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6734911-usado-2024-citroen-c4-131-cv",
+      "url": "https://www.autouncle.pt/pt/d/6776521-usado-2023-opel-corsa-elegance-75-cv",
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907814+00:00",
+      "scraped_at": "2027-01-02T12:57:53.213368+00:00",
       "details": {
         "fonte_raw": "autouncle_http"
       },
@@ -362,183 +538,7 @@
       "discount_pct": 13.0,
       "score": 20,
       "confidence": 0.85,
-      "id": "92a3d085a157b626"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6579930-usado-2022-hyundai-santa-fe-200-cv",
-      "title": "Hyundai Santa Fe 200 HP | Bom preço",
-      "price": 31490.0,
-      "market_estimate": 36213.5,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6579930-usado-2022-hyundai-santa-fe-200-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907859+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "057da58fea10ea22"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6581390-usado-2021-bmw-x1-116-cv",
-      "title": "BMW X1 116 HP | Bom preço",
-      "price": 19790.0,
-      "market_estimate": 22758.5,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6581390-usado-2021-bmw-x1-116-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907904+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "d9a492e0f078655f"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6696965-usado-2023-citroen-c4-131-cv",
-      "title": "Citroën C4 131 HP | Bom preço",
-      "price": 14499.0,
-      "market_estimate": 16673.85,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6696965-usado-2023-citroen-c4-131-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.907954+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "c5ca1349dbde9ac1"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6700434-usado-2018-opel-crossland-x-83-cv",
-      "title": "Opel Crossland X 83 HP | Bom preço",
-      "price": 8690.0,
-      "market_estimate": 9993.5,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6700434-usado-2018-opel-crossland-x-83-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.908001+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "4edc208bcf5c7fe2"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6614599-usado-2017-volvo-v90-190-cv",
-      "title": "Volvo V90 190 HP | Super preço",
-      "price": 19990.0,
-      "market_estimate": 22988.5,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6614599-usado-2017-volvo-v90-190-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.908048+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "44c54650925c054e"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6622916-usado-2022-peugeot-308-130-cv",
-      "title": "Peugeot 308 130 HP | Bom preço",
-      "price": 13989.0,
-      "market_estimate": 16087.349999999999,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6622916-usado-2022-peugeot-308-130-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.908098+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "8ea7c49cbb34f60e"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6630509-usado-2024-cupra-born-204-cv",
-      "title": "Cupra Born 204 HP | Bom preço",
-      "price": 26990.0,
-      "market_estimate": 31038.499999999996,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6630509-usado-2024-cupra-born-204-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.908147+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "1cae557666ba9dac"
-    },
-    {
-      "portal": "AutoUncle",
-      "category": "carro",
-      "external_id": "https://www.autouncle.pt/pt/d/6705760-usado-2019-vw-golf-vii-115-cv",
-      "title": "Volkswagen Golf VII 115 HP | Bom preço",
-      "price": 12390.0,
-      "market_estimate": 14248.499999999998,
-      "currency": "EUR",
-      "url": "https://www.autouncle.pt/pt/d/6705760-usado-2019-vw-golf-vii-115-cv",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:39.908195+00:00",
-      "details": {
-        "fonte_raw": "autouncle_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "f29cadc27a5544cc"
+      "id": "8842b140d1e9345c"
     },
     {
       "portal": "Watchfinder",
@@ -552,7 +552,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341687+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803365+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -574,7 +574,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341716+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803397+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -596,7 +596,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341727+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803408+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -618,7 +618,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341736+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803418+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -640,7 +640,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341745+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803429+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -662,7 +662,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341753+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803437+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -684,7 +684,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341848+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803550+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -706,7 +706,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341881+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803588+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -728,7 +728,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341915+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803629+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -750,7 +750,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341948+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803671+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -759,28 +759,6 @@
       "score": 20,
       "confidence": 0.85,
       "id": "23653a006982c83d"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/specialities/511-12-39-21-99-002/464478",
-      "title": "Omega Specialities 511.12.39.21.99.002 Box Papers Year 2022",
-      "price": 6605.0,
-      "market_estimate": 7595.749999999999,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/specialities/511-12-39-21-99-002/464478",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.341979+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "45fa0aebb36b1d0a"
     },
     {
       "portal": "Watchfinder",
@@ -794,7 +772,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342009+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803707+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -816,7 +794,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342042+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803746+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -838,7 +816,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342075+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803787+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -860,7 +838,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342108+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803828+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -882,7 +860,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342139+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803866+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -904,7 +882,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342172+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803904+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -913,28 +891,6 @@
       "score": 20,
       "confidence": 0.85,
       "id": "dd02d602a87b2c2a"
-    },
-    {
-      "portal": "Watchfinder",
-      "category": "relogio",
-      "external_id": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-03-001/465131",
-      "title": "Manufacturer's Warranty Omega Seamaster Diver 300m 210.32.42.20.03.001 Box Papers Year 2025",
-      "price": 5030.0,
-      "market_estimate": 5784.5,
-      "currency": "USD",
-      "url": "https://www.watchfinder.com/watches/omega/seamaster-diver-300m/210-32-42-20-03-001/465131",
-      "zone": null,
-      "area_m2": null,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342206+00:00",
-      "details": {
-        "fonte_raw": "watchfinder_http"
-      },
-      "is_real": true,
-      "discount_pct": 13.0,
-      "score": 20,
-      "confidence": 0.85,
-      "id": "92d685e9871e0362"
     },
     {
       "portal": "Watchfinder",
@@ -948,7 +904,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342238+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803942+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -970,7 +926,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342271+00:00",
+      "scraped_at": "2027-01-02T12:57:55.803981+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -992,7 +948,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342305+00:00",
+      "scraped_at": "2027-01-02T12:57:55.804033+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -1014,7 +970,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342338+00:00",
+      "scraped_at": "2027-01-02T12:57:55.804074+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -1036,7 +992,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342369+00:00",
+      "scraped_at": "2027-01-02T12:57:55.804111+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -1058,7 +1014,7 @@
       "zone": null,
       "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:43.342400+00:00",
+      "scraped_at": "2027-01-02T12:57:55.804147+00:00",
       "details": {
         "fonte_raw": "watchfinder_http"
       },
@@ -1069,40 +1025,62 @@
       "id": "8c73fb3e2131f9e1"
     },
     {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-olivais-lis-45599147?utm_source=li&utm_medium=gallery&utm_content=45599147",
-      "title": "Apartamento T2 em Olivais, Lisboa: 1 lugar de garagem",
-      "price": null,
-      "market_estimate": 568800.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-olivais-lis-45599147?utm_source=li&utm_medium=gallery&utm_content=45599147",
-      "zone": "Lisboa Centro",
-      "area_m2": 79.0,
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/panerai/luminor-regatta-blu-mare/pam01216/426328",
+      "title": "Panerai Luminor Regatta Blu Mare PAM01216 Box Papers Year 2022",
+      "price": 11900.0,
+      "market_estimate": 13684.999999999998,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/panerai/luminor-regatta-blu-mare/pam01216/426328",
+      "zone": null,
+      "area_m2": null,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.826223+00:00",
+      "scraped_at": "2027-01-02T12:57:55.804182+00:00",
       "details": {
-        "fonte_raw": "custojusto_http"
+        "fonte_raw": "watchfinder_http"
       },
       "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
+      "discount_pct": 13.0,
+      "score": 20,
       "confidence": 0.85,
-      "id": "441204d2fbd3546e"
+      "id": "7c760ed7d175ee91"
+    },
+    {
+      "portal": "Watchfinder",
+      "category": "relogio",
+      "external_id": "https://www.watchfinder.com/watches/tag-heuer/carrera/cv2a1ab-ba0738/439978",
+      "title": "-12% Tag Heuer Carrera CV2A1AB.BA0738 Box Papers Year 2017",
+      "price": 2630.0,
+      "market_estimate": 3024.4999999999995,
+      "currency": "USD",
+      "url": "https://www.watchfinder.com/watches/tag-heuer/carrera/cv2a1ab-ba0738/439978",
+      "zone": null,
+      "area_m2": null,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:55.804221+00:00",
+      "details": {
+        "fonte_raw": "watchfinder_http"
+      },
+      "is_real": true,
+      "discount_pct": 13.0,
+      "score": 20,
+      "confidence": 0.85,
+      "id": "8f6867e27f2c5451"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-com-56-m-na--45515110?utm_source=li&utm_medium=gallery&utm_content=45515110",
-      "title": "Apartamento T1 com 56 m², na Ajuda, Lisboa",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-belem-lisbo-45355248?utm_source=li&utm_medium=gallery&utm_content=45355248",
+      "title": "Apartamento T2 em Belém, Lisboa",
       "price": null,
-      "market_estimate": 403200.0,
+      "market_estimate": 482400.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-com-56-m-na--45515110?utm_source=li&utm_medium=gallery&utm_content=45515110",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-belem-lisbo-45355248?utm_source=li&utm_medium=gallery&utm_content=45355248",
       "zone": "Lisboa Centro",
-      "area_m2": 56.0,
+      "area_m2": 67.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.826446+00:00",
+      "scraped_at": "2027-01-02T12:57:46.005236+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1110,21 +1088,21 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "d2b0826e041e3822"
+      "id": "b6de8aa091945126"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-mem-martins--45486569",
-      "title": "Apartamento T3 Em Mem-Martins Com Duas Varandas...",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-renovado-no-cor-45473822?utm_source=li&utm_medium=gallery&utm_content=45473822",
+      "title": "Apartamento T2 Renovado no Coração da Mouraria Lisboa",
       "price": null,
-      "market_estimate": 633600.0,
+      "market_estimate": 352800.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-mem-martins--45486569",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-renovado-no-cor-45473822?utm_source=li&utm_medium=gallery&utm_content=45473822",
       "zone": "Lisboa Centro",
-      "area_m2": 88.0,
+      "area_m2": 49.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.826671+00:00",
+      "scraped_at": "2027-01-02T12:57:46.005526+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1132,21 +1110,21 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "eaba17dcbd6ae668"
+      "id": "0e191c33172c4c2e"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-boas-areas-com-4-varandas--45482054",
-      "title": "T3 boas áreas com 4 varandas, elevador e parqueamento",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/carcavelos-apartamento-t3-1-co-45488154",
+      "title": "Carcavelos-Apartamento T3+1 Com Aproveitamento De Sótão Centro Carcavelos",
       "price": null,
-      "market_estimate": 993600.0,
+      "market_estimate": 1339200.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-boas-areas-com-4-varandas--45482054",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/carcavelos-apartamento-t3-1-co-45488154",
       "zone": "Lisboa Centro",
-      "area_m2": 138.0,
+      "area_m2": 186.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.826888+00:00",
+      "scraped_at": "2027-01-02T12:57:46.005788+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1154,21 +1132,21 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "604a96bdfd586ead"
+      "id": "41ce3de8ff2bd017"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t1-1-com-74m2-na-agualva-cacem-45486474",
-      "title": "T1+1 com 74m2 na Agualva-Cacém e São Marcos",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-em-benfica-lisboa-a-porta--45488142",
+      "title": "T3 Em Benfica: Lisboa À Porta, Espaço Para Viver",
       "price": null,
-      "market_estimate": 532800.0,
+      "market_estimate": 712800.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t1-1-com-74m2-na-agualva-cacem-45486474",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-em-benfica-lisboa-a-porta--45488142",
       "zone": "Lisboa Centro",
-      "area_m2": 74.0,
+      "area_m2": 99.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.827074+00:00",
+      "scraped_at": "2027-01-02T12:57:46.006034+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1176,21 +1154,21 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "4bb882c4ce5fa7d6"
+      "id": "ea682b8eceb15a6c"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-com-melhorament-45486349",
-      "title": "Apartamento t3 com melhoramentos e arrecadação tapada das mercês",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-mafra-45588531",
+      "title": "Apartamento T3 Mafra",
       "price": null,
-      "market_estimate": 669600.0,
+      "market_estimate": 626400.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-com-melhorament-45486349",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-mafra-45588531",
       "zone": "Lisboa Centro",
-      "area_m2": 93.0,
+      "area_m2": 87.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.827285+00:00",
+      "scraped_at": "2027-01-02T12:57:46.006256+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1198,183 +1176,7 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "a0003f42421009e0"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-44250603",
-      "title": "Apartamento T2 Mafra",
-      "price": null,
-      "market_estimate": 583200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-44250603",
-      "zone": "Lisboa Centro",
-      "area_m2": 81.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.827476+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "e9fa849fe24baf16"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-mafra-44432683",
-      "title": "Apartamento T1 Mafra",
-      "price": null,
-      "market_estimate": 532800.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-mafra-44432683",
-      "zone": "Lisboa Centro",
-      "area_m2": 74.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.827677+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "a2f528aeeb84de3b"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-44432682",
-      "title": "Apartamento T2 Mafra",
-      "price": null,
-      "market_estimate": 770400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-44432682",
-      "zone": "Lisboa Centro",
-      "area_m2": 107.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.827867+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "404e78bad1e6a9da"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/2-com-suite-varanda-lareira--45550762",
-      "title": "2 Com Suíte, Varanda, Lareira E Arrecadação | Casal De Cambra",
-      "price": null,
-      "market_estimate": 799200.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/2-com-suite-varanda-lareira--45550762",
-      "zone": "Lisboa Centro",
-      "area_m2": 111.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.828070+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "a900da5160bea168"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/o-conforto-de-uma-casa-moderna-45550733",
-      "title": "O Conforto De Uma Casa Moderna, Num Ambiente...",
-      "price": null,
-      "market_estimate": 561600.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/o-conforto-de-uma-casa-moderna-45550733",
-      "zone": "Lisboa Centro",
-      "area_m2": 78.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.828259+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "79fe17910a2a550e"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-duplex-penthouse-no-centro--45399030",
-      "title": "T3 Duplex Penthouse no centro de Lisboa em Arroios",
-      "price": null,
-      "market_estimate": 936000.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-duplex-penthouse-no-centro--45399030",
-      "zone": "Lisboa Centro",
-      "area_m2": 130.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.828450+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "93ff6cb0d4b06998"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-implex-no-centro-de-lisboa--45399022",
-      "title": "T3 Implex no centro de Lisboa com jardim privativo",
-      "price": null,
-      "market_estimate": 1454400.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-implex-no-centro-de-lisboa--45399022",
-      "zone": "Lisboa Centro",
-      "area_m2": 202.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.828655+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "111429ed7b7dba46"
-    },
-    {
-      "portal": "Custo Justo",
-      "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-renovado-em-alc-45572838",
-      "title": "Apartamento T3 Renovado em Alcântara, Lisboa",
-      "price": null,
-      "market_estimate": 849600.0,
-      "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-renovado-em-alc-45572838",
-      "zone": "Lisboa Centro",
-      "area_m2": 118.0,
-      "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.828852+00:00",
-      "details": {
-        "fonte_raw": "custojusto_http"
-      },
-      "is_real": true,
-      "discount_pct": 0,
-      "score": 0,
-      "confidence": 0.85,
-      "id": "5bfb27bab6f87d53"
+      "id": "472ce7ec1a595f9e"
     },
     {
       "portal": "Custo Justo",
@@ -1388,7 +1190,7 @@
       "zone": "Lisboa Centro",
       "area_m2": 65.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.829049+00:00",
+      "scraped_at": "2027-01-02T12:57:46.006488+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1410,7 +1212,7 @@
       "zone": "Lisboa Centro",
       "area_m2": 56.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.829220+00:00",
+      "scraped_at": "2027-01-02T12:57:46.006704+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1419,6 +1221,28 @@
       "score": 0,
       "confidence": 0.85,
       "id": "740f4f4eb28d7094"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-renovado-em-alc-45572838",
+      "title": "Apartamento T3 Renovado em Alcântara, Lisboa",
+      "price": null,
+      "market_estimate": 849600.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-renovado-em-alc-45572838",
+      "zone": "Lisboa Centro",
+      "area_m2": 118.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.006940+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "5bfb27bab6f87d53"
     },
     {
       "portal": "Custo Justo",
@@ -1432,7 +1256,7 @@
       "zone": "Lisboa Centro",
       "area_m2": 10.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.829400+00:00",
+      "scraped_at": "2027-01-02T12:57:46.007172+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1445,16 +1269,16 @@
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t2-em-marvila-conforto-mode-45550693",
-      "title": "T2 Em Marvila - Conforto, Modernidade E Uma...",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-amadora-remodelado-44722692",
+      "title": "T3 amadora - remodelado",
       "price": null,
-      "market_estimate": 597600.0,
+      "market_estimate": 720000.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t2-em-marvila-conforto-mode-45550693",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-amadora-remodelado-44722692",
       "zone": "Lisboa Centro",
-      "area_m2": 83.0,
+      "area_m2": 100.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.829595+00:00",
+      "scraped_at": "2027-01-02T12:57:46.007378+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1462,21 +1286,21 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "a8a63302acaf2293"
+      "id": "8df959e861b8cf7b"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-camarate-un-45111120",
-      "title": "Apartamento T3 em Camarate, Unhos e Apelação",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-em-olivais-de-9-45176804",
+      "title": "Apartamento T4 em Olivais de 90 m2",
       "price": null,
-      "market_estimate": 540000.0,
+      "market_estimate": 648000.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-camarate-un-45111120",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-em-olivais-de-9-45176804",
       "zone": "Lisboa Centro",
-      "area_m2": 75.0,
+      "area_m2": 90.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.829785+00:00",
+      "scraped_at": "2027-01-02T12:57:46.007575+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1484,21 +1308,21 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "b28f3190c86b090d"
+      "id": "202f693a6aa485bd"
     },
     {
       "portal": "Custo Justo",
       "category": "imovel",
-      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-44781852",
-      "title": "Apartamento T2 Mafra",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-em-arroios-45223443",
+      "title": "Apartamento T1 em Arroios",
       "price": null,
-      "market_estimate": 792000.0,
+      "market_estimate": 288000.0,
       "currency": "EUR",
-      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-mafra-44781852",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-em-arroios-45223443",
       "zone": "Lisboa Centro",
-      "area_m2": 110.0,
+      "area_m2": 40.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:31.829963+00:00",
+      "scraped_at": "2027-01-02T12:57:46.007788+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1506,7 +1330,183 @@
       "discount_pct": 0,
       "score": 0,
       "confidence": 0.85,
-      "id": "c375183638e3b116"
+      "id": "22abb5a721daef4b"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t5-em-santo-antoni-45401902",
+      "title": "Apartamento T5 em Santo António",
+      "price": null,
+      "market_estimate": 1634400.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t5-em-santo-antoni-45401902",
+      "zone": "Lisboa Centro",
+      "area_m2": 227.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.008013+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "9ad4f42e48d02901"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-mafra-44775101",
+      "title": "Apartamento T3 Mafra",
+      "price": null,
+      "market_estimate": 849600.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-mafra-44775101",
+      "zone": "Lisboa Centro",
+      "area_m2": 118.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.008228+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "0d41bdcb2855ab44"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-novo-com-charme-44753155",
+      "title": "Apartamento T2 Novo Com Charme E Acabamentos...",
+      "price": null,
+      "market_estimate": 396000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-novo-com-charme-44753155",
+      "zone": "Lisboa Centro",
+      "area_m2": 55.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.008439+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "7abb0827cdf78c1b"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-em-arroios-ex-44880193",
+      "title": "Apartamento T1 em Arroios Excelente de Investimento",
+      "price": null,
+      "market_estimate": 244800.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t1-em-arroios-ex-44880193",
+      "zone": "Lisboa Centro",
+      "area_m2": 34.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.008652+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "074334837cc2ef2b"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-renovado-c--44935966",
+      "title": "Apartamento T3 - Renovado, C/ Estacionamento,...",
+      "price": null,
+      "market_estimate": 936000.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-renovado-c--44935966",
+      "zone": "Lisboa Centro",
+      "area_m2": 130.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.008867+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "40687f730a6168d6"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-com-varanda-remodelado-em-b-44752485",
+      "title": "T3 com Varanda Remodelado em Benfica",
+      "price": null,
+      "market_estimate": 604800.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/t3-com-varanda-remodelado-em-b-44752485",
+      "zone": "Lisboa Centro",
+      "area_m2": 84.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.009085+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "71e4b2a2a8988df4"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-em-areeiro-45401504",
+      "title": "Apartamento T4 em Areeiro",
+      "price": null,
+      "market_estimate": 1346400.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t4-em-areeiro-45401504",
+      "zone": "Lisboa Centro",
+      "area_m2": 187.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.009298+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "9b947009152d106e"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-cascais-e-es-45551618",
+      "title": "Apartamento T3 em Cascais e Estoril de 131 m2",
+      "price": null,
+      "market_estimate": 943200.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t3-em-cascais-e-es-45551618",
+      "zone": "Lisboa Centro",
+      "area_m2": 131.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:46.009501+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "e367ff69c14b9431"
     },
     {
       "portal": "Custo Justo",
@@ -1520,7 +1520,7 @@
       "zone": "Parque das Nações",
       "area_m2": 118.0,
       "posted_date": null,
-      "scraped_at": "2027-01-01T14:27:35.769719+00:00",
+      "scraped_at": "2027-01-02T12:57:49.818708+00:00",
       "details": {
         "fonte_raw": "custojusto_http"
       },
@@ -1529,6 +1529,28 @@
       "score": 0,
       "confidence": 0.85,
       "id": "a4e70cab1d78fe53"
+    },
+    {
+      "portal": "Custo Justo",
+      "category": "imovel",
+      "external_id": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-venteira-am-45543841?utm_source=li&utm_medium=gallery&utm_content=45543841",
+      "title": "Apartamento T2 em Venteira, Amadora: varanda",
+      "price": null,
+      "market_estimate": 569600.0,
+      "currency": "EUR",
+      "url": "https://www.custojusto.pt/lisboa/imobiliario/apartamentos/apartamento-t2-em-venteira-am-45543841?utm_source=li&utm_medium=gallery&utm_content=45543841",
+      "zone": "Parque das Nações",
+      "area_m2": 89.0,
+      "posted_date": null,
+      "scraped_at": "2027-01-02T12:57:49.818952+00:00",
+      "details": {
+        "fonte_raw": "custojusto_http"
+      },
+      "is_real": true,
+      "discount_pct": 0,
+      "score": 0,
+      "confidence": 0.85,
+      "id": "4c10f3f3b7e46a96"
     }
   ]
 }
